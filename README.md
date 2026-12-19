@@ -31,8 +31,8 @@ Exchange Student in Information Systems Technology and Design @ SUTD (Singapore 
 
 | Certification | Issuer | Result | Date |
 |:--|:--|:--|:--|
+| 정보처리기사 | 한국산업인력공단 | 합격 | `2026.12` |
 | TOEIC Speaking | ETS | Advanced Low | `2026.09` |
-| 정보처리기사 | 한국산업인력공단 | 필기 합격 | `2026.03` |
 | SQLD | 한국데이터산업진흥원 | 합격 | `2025.09` |
 
 ---
